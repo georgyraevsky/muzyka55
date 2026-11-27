@@ -163,6 +163,34 @@
   .eq span:nth-child(6) { animation-delay: 410ms; }
   .eq span:nth-child(7) { animation-delay: 200ms; }
 
+  /* Карточка инструмента: тёплая подложка, тонкая бронзовая кромка */
+  .instrument-card {
+    background: var(--color-paper);
+    border: 1px solid rgba(138, 98, 52, 0.16);
+    border-radius: 1.5rem;
+    box-shadow:
+      0 1px 2px rgba(24, 22, 20, 0.04),
+      0 18px 44px -26px rgba(24, 22, 20, 0.2);
+    transition:
+      box-shadow 0.65s var(--ease-expo),
+      transform 0.65s var(--ease-expo),
+      border-color 0.65s var(--ease-expo);
+  }
+
+  .instrument-card:hover {
+    border-color: rgba(138, 98, 52, 0.26);
+    box-shadow:
+      0 1px 2px rgba(24, 22, 20, 0.05),
+      0 26px 60px -30px rgba(24, 22, 20, 0.26);
+    transform: translateY(-3px);
+  }
+
+  @media (hover: none) {
+    .instrument-card:hover {
+      transform: none;
+    }
+  }
+
   /* Мехи аккордеона: карточки программ плавно расширяются при наведении */
   .bellows img {
     transition: transform 0.9s var(--ease-expo);
